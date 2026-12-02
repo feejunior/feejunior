@@ -20,10 +20,10 @@ THEMES = {
 
 PROFILE = [
     ("Role", "Software Engineer"),
-    ("Stack", "Python, Django, JavaScript, TypeScript, MySQL"),
+    ("Stack", "Python, Django, Node.js, JavaScript, TypeScript, MySQL"),
     ("OS", "Linux, Windows"),
     ("Host", "Verzel"),
-    ("Learning", "Pós Eng. de Software - Estácio"),
+    ("Learning", "Post. Software Eng. - Estácio"),
 ]
 
 CONTACT = [
