@@ -20,7 +20,7 @@ THEMES = {
 
 PROFILE = [
     ("Role", "Software Engineer"),
-    ("Stack", "Python, Django, Node.js, JavaScript, TypeScript, MySQL"),
+    ("Stack", "Python, Django, Node.js, JavaScript, MySQL"),
     ("OS", "Linux, Windows"),
     ("Host", "Verzel"),
     ("Learning", "Post. Software Eng. - Estácio"),
