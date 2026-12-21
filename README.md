@@ -41,7 +41,6 @@
 ![Java](https://img.shields.io/badge/Java-107C10?style=for-the-badge&logo=openjdk&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-107C10?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**QA & Automação**  
 ![Cypress](https://img.shields.io/badge/Cypress-2B2B2B?style=for-the-badge&logo=cypress&logoColor=9BC848)
 ![Playwright](https://img.shields.io/badge/Playwright-2B2B2B?style=for-the-badge&logo=playwright&logoColor=9BC848)
 ![Selenium](https://img.shields.io/badge/Selenium-2B2B2B?style=for-the-badge&logo=selenium&logoColor=9BC848)
