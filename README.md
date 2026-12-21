@@ -12,7 +12,7 @@
 
 </div>
 
-> *"Automatizando testes, construindo backends e quebrando sistemas antes que eles quebrem em produção."*
+> *"Construindo APIs, modelando bancos e colocando sistema em produção sem medo do deploy de sexta."*
 
 ---
 
@@ -20,9 +20,9 @@
 
 | Ícone | Conquista | Descrição | Pontos |
 | :---: | :--- | :--- | :---: |
-| 🟢 | **Bug Hunter** | Quebrou o sistema em staging antes do deploy de sexta-feira | `100G` |
-| ⚡ | **Full-Stack Ready** | Construiu APIs em Node.js/Python e interfaces com React & Next.js | `150G` |
-| 🤖 | **Zero Trabalho Manual** | Automatizou fluxos E2E e API com Cypress, Playwright e Maestro | `200G` |
+| 🚀 | **Deploy de Sexta** | Subiu pra produção na sexta-feira e o servidor continuou de pé | `100G` |
+| ⚡ | **Full-Stack Ready** | Construiu APIs em Node.js, Python e Java e interfaces com React & Next.js | `150G` |
+| 🗄️ | **Arquiteto de Dados** | Modelou bancos PostgreSQL, escreveu migrations e matou query lenta | `200G` |
 | 🐧 | **Pinguim Raiz** | Roda o ambiente de dev no Linux e resolve tudo no terminal | `100G` |
 
 ---
