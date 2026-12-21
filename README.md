@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:107C10,50:52B043,100:9BC848&height=210&section=header&text=FELIPE%20JUNIOR&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=🟢%20Online%20—%20Jogando%20VS%20Code%20|%20Dev%20%26%20QA%20Automation&descAlignY=62&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:107C10,50:52B043,100:9BC848&height=210&section=header&text=FELIPE%20JUNIOR&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=🟢%20Online%20—%20Jogando%20VS%20Code%20|%20Fullstack%20Dev&descAlignY=62&descSize=17" width="100%" />
 </div>
 
 <h2 align="center">🎮 XBOX LIVE GAMERCARD</h2>
