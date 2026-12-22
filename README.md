@@ -6,7 +6,7 @@
 
 <div align="center">
 
-| 🟢 **Gamertag** | ⭐ **Reputação** | 🏆 **Gamerscore** | 🌍 **Zona** |
+| 🟢 **GamerTag** | ⭐ **Reputação** | 🏆 **Gamerscore** | 🌍 **Level** |
 | :---: | :---: | :---: | :---: |
 | **`@feejunior`** | ★★★★★ | **`550 G`** | **Pro / Underground** |
 
@@ -27,18 +27,18 @@
 
 ---
 
-## Tech Stack
+## STACK
 
 <div align="center">
 
 **Desenvolvimento & Backend**  
+![Java](https://img.shields.io/badge/Java-107C10?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-107C10?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-107C10?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-107C10?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-107C10?style=for-the-badge&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-107C10?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-107C10?style=for-the-badge&logo=react&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-107C10?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-107C10?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-107C10?style=for-the-badge&logo=openjdk&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-107C10?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ![Cypress](https://img.shields.io/badge/Cypress-2B2B2B?style=for-the-badge&logo=cypress&logoColor=9BC848)
@@ -62,6 +62,9 @@
 ## ME
 
 <div align="center">
+  <a href="https://feejunior.com.br" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Convidar_para_Party-107C10?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://linkedin.com/in/feejunior" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Convidar_para_Party-107C10?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
