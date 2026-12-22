@@ -67,7 +67,7 @@
 
 <div align="center">
   <a href="https://feejunior.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Convidar_para_Party-107C10?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/Website-Ver_Portf%C3%B3lio-107C10?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/feejunior" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Convidar_para_Party-107C10?style=for-the-badge&logo=linkedin&logoColor=white" />
