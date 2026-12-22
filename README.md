@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:107C10,50:52B043,100:9BC848&height=210&section=header&text=FJR&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=🟢%20Online%20—%20Jogando%20VS%20Code%20|%20Fullstack%20Dev&descAlignY=62&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:107C10,50:52B043,100:9BC848&height=210&section=header&text=FJR&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=🟢%20Online%20—%20Jogando%20Emacs%20|%20Fullstack%20Dev&descAlignY=62&descSize=17" width="100%" />
 </div>
 
 <h2 align="center">CARD</h2>
