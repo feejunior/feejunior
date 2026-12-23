@@ -5,7 +5,7 @@
 <h2 align="center">CARD</h2>
 
 <div align="center">
-  <img src="gamerpic.svg" width="180" alt="Gamerpic" />
+  <img src="avatar.png" width="180" alt="Avatar" />
 </div>
 
 <div align="center">
