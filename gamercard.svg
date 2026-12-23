@@ -18,7 +18,7 @@
 <text x="106" y="70">Rep</text>
 <text x="106" y="95">Pontuação</text>
 <text x="106" y="120">Área</text>
-<text x="370" y="95" text-anchor="end">550</text>
+<text x="370" y="95" text-anchor="end">13651</text>
 <text x="398" y="120" text-anchor="end">Pro</text>
 </g>
 <g transform="translate(0 63)"><use href="#star" x="308" y="0"/><use href="#star" x="329" y="0"/><use href="#star" x="350" y="0"/><use href="#star" x="371" y="0"/><use href="#star" x="392" y="0"/></g>
@@ -27,11 +27,9 @@
 <rect x="12" y="136" width="396" height="240" fill="url(#body)"/>
 <g font-size="16" fill="#ffffff">
 <text x="24" y="168">Jogando Emacs</text>
-<text x="24" y="206">Felipe Junior</text>
+<text x="24" y="206">Software Engineer</text>
 <text x="24" y="227">SÃO PAULO, BRASIL</text>
 <text x="24" y="268">Java · Python · Node.js · TypeScript</text>
-<text x="24" y="289">JavaScript · React · Next.js</text>
-<text x="24" y="310">PostgreSQL · Cypress · Playwright</text>
-<text x="24" y="331">Selenium · Postman</text>
+<text x="24" y="289">JavaScript · React · PostgreSQL</text>
 </g>
 </svg>
